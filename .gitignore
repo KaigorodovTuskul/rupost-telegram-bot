@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+data/
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3.lock
+*.log
+*.log.*
+dist/
+
+# Local terminal shortcut; not part of the bot launcher.
+/run_cmd.bat
